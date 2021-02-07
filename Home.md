@@ -1,7 +1,7 @@
 ```
 Welcome to the Scoopyman wiki!
 
-FLAGS             USE CASE<br>
+FLAGS             USE CASE
 -                 Show this page. Yeah that's how you got here
 -S                Install an/multiiple apps
 -Syu              Update the system and install apps (if you want tho)
