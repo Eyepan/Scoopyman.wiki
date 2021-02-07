@@ -1,3 +1,4 @@
+```
 Welcome to the Scoopyman wiki!
 
 FLAGS             USE CASE<br>
